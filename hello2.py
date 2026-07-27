@@ -1,2 +1,2 @@
 print("hello, World!")
-ㅎㅎ
+print("보지마라")
